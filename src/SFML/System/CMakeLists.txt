@@ -37,6 +37,8 @@ set(SRC
     ${INCROOT}/FileInputStream.hpp
     ${SRCROOT}/MemoryInputStream.cpp
     ${INCROOT}/MemoryInputStream.hpp
+    ${INCROOT}/ResourceManager.hpp
+    ${INCROOT}/ResourceManager.inl
     ${INCROOT}/SuspendAwareClock.hpp
 )
 source_group("" FILES ${SRC})

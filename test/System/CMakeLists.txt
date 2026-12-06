@@ -6,6 +6,7 @@ set(SYSTEM_SRC
     Exception.test.cpp
     FileInputStream.test.cpp
     MemoryInputStream.test.cpp
+    ResourceManager.test.cpp
     Sleep.test.cpp
     String.test.cpp
     Time.test.cpp
