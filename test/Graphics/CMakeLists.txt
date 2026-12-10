@@ -23,6 +23,7 @@ set(GRAPHICS_SRC
     StencilMode.test.cpp
     Text.test.cpp
     Texture.test.cpp
+    TextureUploadConverter.test.cpp
     Transform.test.cpp
     Transformable.test.cpp
     Vertex.test.cpp

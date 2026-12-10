@@ -38,6 +38,8 @@ set(SRC
     ${INCROOT}/StencilMode.hpp
     ${SRCROOT}/Texture.cpp
     ${INCROOT}/Texture.hpp
+    ${SRCROOT}/TextureUploadConverter.cpp
+    ${INCROOT}/TextureUploadConverter.hpp
     ${SRCROOT}/TextureSaver.cpp
     ${SRCROOT}/TextureSaver.hpp
     ${SRCROOT}/Transform.cpp
