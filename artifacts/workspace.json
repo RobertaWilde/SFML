@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid80374",
+  "B": "/home/dev/feedback/uid80374",
+  "sha": "c36815307e78f08760fc46160c3b8fb5cfb933aa",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "SFML",
+    "repo": "SFML",
+    "sha": "c36815307e78f08760fc46160c3b8fb5cfb933aa"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "SFML",
+    "cloneUrl": "https://github.com/RobertaWilde/SFML.git"
+  },
+  "at": "2026-12-10T22:47:29.311Z"
+}
